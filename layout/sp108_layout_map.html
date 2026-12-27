@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>SP108 左置数字键盘全尺寸 — 键位布局与日语标符号图</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; background: #0f1117; color: #e5e7eb; font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "Yu Gothic", sans-serif; }
+  .wrap { max-width: 1440px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 20px; color: #fff; }
+  .sub { font-size: 13px; color: #9ca3af; margin-bottom: 16px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .tab { background: #1c2130; color: #cbd5e1; border: 1px solid #303952; border-radius: 8px; padding: 8px 14px; font-size: 13px; cursor: pointer; transition: .15s; }
+  .tab:hover { background: #262e42; }
+  .tab.active { background: #2563eb; color: #fff; border-color: #3b82f6; font-weight: 600; }
+  .case-frame {
+    position: relative;
+    background: linear-gradient(180deg, #2b3140 0%, #202531 100%);
+    border: 2px solid #444d63;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.55);
+    overflow-x: auto;
+  }
+  .kb { position: relative; width: 1305px; height: 363px; margin: 0 auto; }
+  .key {
+    position: absolute;
+    border-radius: 6px;
+    padding: 4px 5px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.15;
+    border: 1px solid rgba(0,0,0,0.35);
+    box-shadow: inset 0 -3px 0 rgba(0,0,0,0.18), 0 2px 4px rgba(0,0,0,0.35);
+    user-select: none;
+    transition: transform .08s, filter .12s;
+  }
+  .key:hover { transform: translateY(1px); filter: brightness(1.06); z-index: 5; }
+  .tl { position: absolute; left: 5px; top: 4px; font-size: 11px; }
+  .bl { position: absolute; left: 5px; bottom: 5px; font-size: 10px; font-weight: 500; }
+  .bl.red { color: #b91c1c; font-weight: 600; }
+  .tr { position: absolute; right: 5px; top: 4px; font-size: 10px; color: #b91c1c; font-weight: 600; }
+  .br { position: absolute; right: 5px; bottom: 5px; font-size: 10.5px; color: #b91c1c; font-weight: 600; }
+  .key .sz { position: absolute; right: 4px; bottom: 3px; font-size: 9px; background: rgba(255,255,255,0.9); color: #dc2626; padding: 0 2px; border-radius: 2px; font-weight: 700; display: none; }
+  .show-sizes .key .sz { display: block; }
+  .show-sizes .br { opacity: 0.2; }
+  .c-alpha { background: #f3f4f6; color: #111827; }
+  .c-mod   { background: #d1d5db; color: #111827; }
+  .c-yel   { background: #fde68a; color: #78350f; }
+  .c-cyan  { background: #bae6fd; color: #0c4a6e; }
+  .c-fn    { background: #c7d2fe; color: #1e1b4b; }
+  .c-hi    { background: #34d399; color: #064e3b; }
+  .c-dim   { background: #374151; color: #6b7280; }
+  .c-dim .tr, .c-dim .br, .c-dim .bl { color: #6b7280; opacity: 0.4; }
+  .knob {
+    position: absolute; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #e5e7eb, #9ca3af 55%, #4b5563);
+    border: 3px solid #111827;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5), inset 0 1px 2px rgba(255,255,255,0.6);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: #111827; font-size: 10px; font-weight: 700; line-height: 1.15;
+  }
+  .oled {
+    position: absolute; border-radius: 6px;
+    background: #090d14; border: 2px solid #4b5563;
+    display: flex; align-items: center; justify-content: center; flex-direction: column;
+    color: #38bdf8; font-family: ui-monospace, Consolas, monospace; font-size: 10px;
+    box-shadow: inset 0 0 12px rgba(56,189,248,0.22);
+  }
+  .dongle {
+    position: absolute; border-radius: 6px;
+    background: repeating-linear-gradient(45deg, #272e3f, #272e3f 6px, #2f384d 6px, #2f384d 12px);
+    border: 1px dashed #64748b;
+    display: flex; align-items: center; justify-content: center;
+    color: #94a3b8; font-size: 10.5px; font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SP108 左置数字键盘全尺寸 — 含完整日语假名与日语标点副刻</h1>
+  <div class="sub">红色刻字为日语假名及日语标点（<code>ー 「 」 ゛ ゜ 、 。 ・</code>）· 2.4G 接收器磁吸收纳仓隐藏于底壳右后侧壁（正面方向键上方留白整洁）</div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="setLayer('base', this)">① 默认基础层（含日语副刻）</button>
+    <button class="tab" onclick="setLayer('jis', this)">② 日文叠加层（Fn + N）</button>
+    <button class="tab" onclick="setLayer('mac', this)">③ macOS 叠加层（Fn + M）</button>
+    <button class="tab" onclick="setLayer('fn', this)">④ Fn 功能层（蓝牙/2.4G/灯光）</button>
+    <button class="tab" onclick="setLayer('sizes', this)">⑤ 键帽尺寸核对</button>
+  </div>
+
+  <div class="case-frame">
+    <div id="kb" class="kb"></div>
+  </div>
+</div>
+
+<script>
+const U = 58, GAP = 3;
+// [x, y, w, h, id, tl, bl, tr(red), br(red), cls, blRed, jis, mac, fn]
+const KEYS = [
+  [4.25,0,1,1,"0,4","Esc","","","","c-mod",0,"","",""],
+  [6.25,0,1,1,"0,5","F1","","","","c-alpha",0,"","",""], [7.25,0,1,1,"0,6","F2","","","","c-alpha",0,"","",""], [8.25,0,1,1,"0,7","F3","","","","c-alpha",0,"","",""], [9.25,0,1,1,"0,8","F4","","","","c-alpha",0,"","",""],
+  [10.75,0,1,1,"0,9","F5","","","","c-mod",0,"","",""], [11.75,0,1,1,"0,10","F6","","","","c-mod",0,"","",""], [12.75,0,1,1,"6,0","F7","","","","c-mod",0,"","",""], [13.75,0,1,1,"6,1","F8","","","","c-mod",0,"","",""],
+  [15.25,0,1,1,"6,2","F9","","","","c-alpha",0,"","",""], [16.25,0,1,1,"6,3","F10","","","","c-alpha",0,"","",""], [17.25,0,1,1,"6,4","F11","","","","c-alpha",0,"","",""], [18.25,0,1,1,"6,5","F12","","","","c-alpha",0,"","",""],
+  [19.5,0,1,1,"6,7","PrtSc","","","","c-mod",0,"","",""], [20.5,0,1,1,"6,8","ScrLk","","","","c-mod",0,"","",""], [21.5,0,1,1,"6,9","Pause","","","","c-mod",0,"","",""],
+
+  [0,1.25,1,1,"1,0","Num","Lock","","","c-mod",0,"","",""], [1,1.25,1,1,"1,1","*","","","","c-mod",0,"","",""], [2,1.25,1,1,"1,2","/","","","","c-mod",0,"","",""], [3,1.25,1,1,"1,3","Back","space","","","c-mod",0,"","",""],
+  [4.25,1.25,1,1,"1,4","~","`","","","c-alpha",1,"","",""],
+  [5.25,1.25,1,1,"1,5","!","1","","ぬ","c-alpha",1,"","",""], [6.25,1.25,1,1,"1,6","@","2","","ふ","c-alpha",1,"","",""], [7.25,1.25,1,1,"1,7","#","3","ぁ","あ","c-alpha",1,"","",""],
+  [8.25,1.25,1,1,"1,8","$","4","ぅ","う","c-alpha",1,"","",""], [9.25,1.25,1,1,"1,9","%","5","ぇ","え","c-alpha",1,"","",""], [10.25,1.25,1,1,"1,10","^","6","ぉ","お","c-alpha",1,"","",""], [11.25,1.25,1,1,"7,0","&","7","ゃ","や","c-alpha",1,"","",""],
+  [12.25,1.25,1,1,"7,1","*","8","ゅ","ゆ","c-alpha",1,"","",""], [13.25,1.25,1,1,"7,2","(","9","ょ","よ","c-alpha",1,"","",""], [14.25,1.25,1,1,"7,3",")","0","を","わ","c-alpha",1,"","",""], [15.25,1.25,1,1,"7,4","_","-","ー","ほ","c-alpha",1,"","",""],
+  [16.25,1.25,1,1,"7,5","+","=","","へ","c-alpha",1,"","",""], [17.25,1.25,2,1,"7,6","Backspace","","","","c-mod",0,"","",""],
+  [19.5,1.25,1,1,"7,7","Insert","","","","c-mod",0,"","",""], [20.5,1.25,1,1,"7,8","Home","","","","c-mod",0,"","",""], [21.5,1.25,1,1,"7,9","PgUp","","","","c-mod",0,"","",""],
+
+  [0,2.25,1,1,"2,0","-","","","","c-mod",0,"","",""], [1,2.25,1,1,"2,1","7","","","","c-alpha",0,"","",""], [2,2.25,1,1,"2,2","8","","","","c-alpha",0,"","",""], [3,2.25,1,1,"2,3","9","","","","c-alpha",0,"","",""],
+  [4.25,2.25,1.5,1,"2,4","Tab","","","","c-mod",0,"","",""],
+  [5.75,2.25,1,1,"2,5","Q","","","た","c-alpha",0,"","","BT1\n蓝牙1"], [6.75,2.25,1,1,"2,6","W","","","て","c-alpha",0,"","","BT2\n蓝牙2"], [7.75,2.25,1,1,"2,7","E","","ぃ","い","c-alpha",0,"","","BT3\n蓝牙3"], [8.75,2.25,1,1,"2,8","R","","","す","c-alpha",0,"","","2.4G\n对码"],
+  [9.75,2.25,1,1,"2,9","T","","","か","c-alpha",0,"","",""], [10.75,2.25,1,1,"2,10","Y","","","ん","c-alpha",0,"","",""], [11.75,2.25,1,1,"8,0","U","","","な","c-alpha",0,"","",""], [12.75,2.25,1,1,"8,1","I","","","に","c-alpha",0,"","",""],
+  [13.75,2.25,1,1,"8,2","O","","","ら","c-alpha",0,"","",""], [14.75,2.25,1,1,"8,3","P","","","せ","c-alpha",0,"","",""], [15.75,2.25,1,1,"8,4","{","[","「","゛","c-alpha",1,"","",""], [16.75,2.25,1,1,"8,5","}","]","」","゜","c-alpha",1,"","",""],
+  [17.75,2.25,1.5,1,"8,6","|","\\","","む","c-alpha",1,"","",""],
+  [19.5,2.25,1,1,"8,7","Delete","","","","c-mod",0,"","",""], [20.5,2.25,1,1,"8,8","End","","","","c-mod",0,"","",""], [21.5,2.25,1,1,"8,9","PgDn","","","","c-mod",0,"","",""],
+
+  [0,3.25,1,1,"3,0","+","","","","c-mod",0,"","",""], [1,3.25,1,1,"3,1","4","","","","c-alpha",0,"","",""], [2,3.25,1,1,"3,2","5","","","","c-alpha",0,"","",""], [3,3.25,1,1,"3,3","6","","","","c-alpha",0,"","",""],
+  [4.25,3.25,1.75,1,"3,4","Caps Lock","","","","c-mod",0,"","",""],
+  [6.0,3.25,1,1,"3,5","A","","","ち","c-alpha",0,"","","RGB\n开关"], [7.0,3.25,1,1,"3,6","S","","","と","c-alpha",0,"","","RGB\n灯效"], [8.0,3.25,1,1,"3,7","D","","","し","c-alpha",0,"","","色相+"], [9.0,3.25,1,1,"3,8","F","","","は","c-alpha",0,"","","饱和+"],
+  [10.0,3.25,1,1,"3,9","G","","","き","c-alpha",0,"","","亮度+"], [11.0,3.25,1,1,"3,10","H","","","く","c-alpha",0,"","","速度+"], [12.0,3.25,1,1,"9,0","J","","","ま","c-alpha",0,"","",""], [13.0,3.25,1,1,"9,1","K","","","の","c-alpha",0,"","",""],
+  [14.0,3.25,1,1,"9,2","L","","","り","c-alpha",0,"","",""], [15.0,3.25,1,1,"9,3",":",";","","れ","c-alpha",1,"","",""], [16.0,3.25,1,1,"9,4","\"","'","","け","c-alpha",1,"","","BOOT\n刷机"],
+  [17.0,3.25,2.25,1,"9,5","Enter","","","","c-mod",0,"","",""],
+
+  [0,4.25,1,2,"4,0","Enter","","","","c-mod",0,"","",""], [1,4.25,1,1,"4,1","1","","","","c-alpha",0,"","",""], [2,4.25,1,1,"4,2","2","","","","c-alpha",0,"","",""], [3,4.25,1,1,"4,3","3","","","","c-alpha",0,"","",""],
+  [4.25,4.25,2.25,1,"4,4","Shift","","","","c-mod",0,"","",""],
+  [6.5,4.25,1,1,"4,5","Z","","っ","つ","c-alpha",0,"","",""], [7.5,4.25,1,1,"4,6","X","","","さ","c-alpha",0,"","",""], [8.5,4.25,1,1,"4,7","C","","","そ","c-alpha",0,"","",""], [9.5,4.25,1,1,"4,8","V","","","ひ","c-alpha",0,"","",""],
+  [10.5,4.25,1,1,"4,9","B","","","こ","c-alpha",0,"","","电量\n显示"], [11.5,4.25,1,1,"4,10","N","","","み","c-alpha",0,"","","日文层\n开关"], [12.5,4.25,1,1,"10,0","M","","","も","c-alpha",0,"","","Mac层\n开关"],
+  [13.5,4.25,1,1,"10,1","<",",","、","ね","c-alpha",1,"","",""], [14.5,4.25,1,1,"10,2",">",".","。","る","c-alpha",1,"","",""], [15.5,4.25,1,1,"10,3","?","/","・","め","c-alpha",1,"","",""],
+  [16.5,4.25,2.75,1,"10,4","Shift","","","","c-mod",0,"","",""],
+  [20.5,4.25,1,1,"10,8","↑","","","","c-mod",0,"","",""],
+
+  [1,5.25,2,1,"5,1","0","","","","c-alpha",0,"","",""], [3,5.25,1,1,"5,3",".","","","","c-alpha",0,"","",""],
+  [4.25,5.25,1.25,1,"5,4","Alt","","","","c-yel",0,"","",""], [5.5,5.25,1.25,1,"5,5","Win","","","","c-mod",0,"","Ctrl",""],
+  [6.75,5.25,1.25,1,"5,6","無変換","Fn(默认)","","","c-cyan",0,"無変換\nINT5","英数\nLNG2",""],
+  [8.0,5.25,1.25,1,"5,7","Ctrl","","","","c-yel",0,"","Cmd",""],
+  [9.25,5.25,3,1,"5,8","Space (3u)","","","","c-alpha",0,"","",""],
+  [12.25,5.25,1.25,1,"11,0","変換","BS / Fn","","","c-cyan",0,"変換\nINT4","かな\nLNG1",""],
+  [13.5,5.25,1,1,"11,1","カタカナ","ひらがな","","","c-cyan",0,"かな\nINT2","",""],
+  [14.5,5.25,1.25,1,"11,2","Ctrl","","","","c-yel",0,"","Cmd",""],
+  [15.75,5.25,1,1,"11,3","Fn","","","","c-fn",0,"","",""],
+  [16.75,5.25,1.25,1,"11,4","Menu","","","","c-mod",0,"","",""],
+  [18.0,5.25,1.25,1,"11,5","Alt","","","","c-yel",0,"","",""],
+  [19.5,5.25,1,1,"11,7","←","","","","c-mod",0,"","",""], [20.5,5.25,1,1,"11,8","↓","","","","c-mod",0,"","",""], [21.5,5.25,1,1,"11,9","→","","","","c-mod",0,"","",""],
+];
+
+const kb = document.getElementById('kb');
+function render(mode) {
+  kb.innerHTML = '';
+  kb.classList.toggle('show-sizes', mode === 'sizes');
+  const knob = document.createElement('div');
+  knob.className = 'knob';
+  const kd = 1.08 * U;
+  knob.style.left = (0.9 * U - kd/2) + 'px'; knob.style.top = (0.5 * U - kd/2) + 'px';
+  knob.style.width = kd + 'px'; knob.style.height = kd + 'px';
+  knob.innerHTML = mode === 'fn' ? 'Fn:亮度<br>按:计算器' : (mode === 'sizes' ? 'EC11<br>Ø20mm' : '音量旋钮<br>按:静音');
+  kb.appendChild(knob);
+
+  const oled = document.createElement('div');
+  oled.className = 'oled';
+  oled.style.left = (1.85 * U) + 'px'; oled.style.top = (0.14 * U) + 'px';
+  oled.style.width = (2.1 * U) + 'px'; oled.style.height = (0.72 * U) + 'px';
+  oled.innerHTML = mode === 'sizes' ? '0.91" OLED<br>26×9mm 窗' : '<span>2.4G · 92%</span><span style="font-size:9px;color:#93c5fd">LAYER: ' + mode.toUpperCase() + '</span>';
+  kb.appendChild(oled);
+
+  // 正面方向键上方保持整洁无开槽（2.4G 接收器仓已隐藏至底壳右后壁 X=392~408）
+
+  KEYS.forEach(([x,y,w,h,id,tl,bl,tr,br,cls,blRed,jis,mac,fn]) => {
+    const el = document.createElement('div');
+    let useCls = cls, _tl = tl, _bl = bl, _tr = tr, _br = br, _blRed = blRed;
+    if (mode === 'jis' && jis) { useCls = 'c-hi'; const p = jis.split('\n'); _tl = p[0]; _bl = p[1]||''; _blRed = 0; }
+    else if (mode === 'mac' && mac) { useCls = 'c-hi'; const p = mac.split('\n'); _tl = p[0]; _bl = p[1]||''; _blRed = 0; }
+    else if (mode === 'fn') {
+      if (fn) { useCls = 'c-hi'; const p = fn.split('\n'); _tl = p[0]; _bl = p[1]||''; _tr = ''; _br = ''; _blRed = 0; }
+      else if (tl !== 'Fn' && tl !== '無変換' && tl !== '変換') { useCls = 'c-dim'; }
+    }
+    el.className = 'key ' + useCls;
+    el.style.left = (x * U + GAP/2) + 'px'; el.style.top = (y * U + GAP/2) + 'px';
+    el.style.width = (w * U - GAP) + 'px'; el.style.height = (h * U - GAP) + 'px';
+    const szStr = (h > 1 ? h + 'u竖' : w + 'u');
+    el.innerHTML = `<span class="tl">${_tl}</span><span class="bl ${_blRed?'red':''}">${_bl}</span><span class="tr">${_tr}</span><span class="br">${_br}</span><span class="sz">${szStr}</span>`;
+    el.title = `矩阵: (${id}) | 尺寸: ${w}u × ${h}u`;
+    kb.appendChild(el);
+  });
+}
+function setLayer(mode, btn) {
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  render(mode);
+}
+render('base');
+</script>
+</body>
+</html>

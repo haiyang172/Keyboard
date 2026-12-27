@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "SP108 DIY Keyboard",
+  "description": {
+    "": "One-click parametric 3D generator for SP108 Southpaw Full-Size Keyboard (Top Case, 6-deg Bottom Case, 1.5mm FR4 Plate, and Reference PCB)"
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

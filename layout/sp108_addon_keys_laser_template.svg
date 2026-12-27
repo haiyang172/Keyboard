@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="278.00mm" height="62.00mm" viewBox="0 0 278.00 62.00">
+  <style>
+    text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Microsoft YaHei", "Segoe UI", sans-serif; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="12.0" y="9.0" font-size="3.9" font-weight="700" fill="#111827">SP108 增补 8 颗键 · 1:1 激光镭雕透光矢量图 (已标明淘宝 R1–R4 行高!)</text>
+  <text x="12.0" y="14.6" font-size="2.5" fill="#4b5563">用法：淘宝买现货正刻透光日文套(覆盖100~101键) + 单买下方空白喷油黑透/雾透键帽寄给激光打标店按本图刻字（3u空格也可留纯空白不刻，仅刻后7颗！蓝框不刻）</text>
+  <g id="SP108_8_Addon_Keys">
+  <rect x="12.43" y="20.43" width="56.30" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="15.03" y="23.03" width="51.10" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <rect x="33.58" y="28.49" width="14.00" height="0.70" rx="0.35" fill="#9ca3af"/>
+  <text x="40.58" y="33.95" text-anchor="middle" font-size="2.0" fill="#6b7280">(可选透光细条 / 也可留纯白无刻)</text>  <text x="40.58" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">最底排(淘宝R1)</text>  <text x="40.58" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">3u 空格 (可不刻字!)</text>  <rect x="76.24" y="20.43" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="78.84" y="23.03" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="87.72" y="30.31" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">無変換</text>  <text x="87.72" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">最底排(淘宝R1)</text>  <text x="87.72" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1.25u (Ctrl/Alt同排)</text>  <rect x="106.72" y="20.43" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="109.32" y="23.03" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="118.20" y="30.31" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">変換</text>  <text x="118.20" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">最底排(淘宝R1)</text>  <text x="118.20" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1.25u (Ctrl/Alt同排)</text>  <rect x="137.20" y="20.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="139.80" y="23.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="146.30" y="28.49" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">カタカナ</text>
+  <text x="146.30" y="32.91" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">ひらがな</text>  <text x="146.30" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">最底排(淘宝R1)</text>  <text x="146.30" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1u (Ctrl/Alt同排)</text>  <rect x="162.92" y="20.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="165.52" y="23.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="172.02" y="29.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Fn</text>  <text x="172.02" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">最底排(淘宝R1)</text>  <text x="172.02" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1u (125键套自带可省)</text>  <rect x="188.64" y="20.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="191.24" y="23.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="197.74" y="29.27" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">+</text>  <text x="197.74" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">ASD排(淘宝R2)</text>  <text x="197.74" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1u (左数字区)</text>  <rect x="214.36" y="20.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="216.96" y="23.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="223.46" y="29.27" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">-</text>  <text x="223.46" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">QWE排(淘宝R3)</text>  <text x="223.46" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1u (左数字区)</text>  <rect x="240.07" y="20.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="242.67" y="23.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="249.17" y="30.31" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">BS</text>  <text x="249.17" y="44.5" text-anchor="middle" font-size="2.5" font-weight="700" fill="#1d4ed8">数字排(淘宝R4)</text>  <text x="249.17" y="49.2" text-anchor="middle" font-size="2.2" fill="#374151">1u (左数字区)</text>
+  </g>
+</svg>

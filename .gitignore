@@ -1,0 +1,32 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor local settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# KiCad local workspace state, backups & lock files (keep .kicad_pro, .kicad_sch, .kicad_pcb!)
+*.kicad_prl
+*-backups/
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+
+# Temporary CAD / export scratch files
+*.tmp
+*.log
+*.zip

@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="456.62mm" height="167.06mm" viewBox="0 0 456.62 167.06">
+  <style>
+    text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Microsoft YaHei", "Segoe UI", sans-serif; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="14.00" y="10.0" font-size="4.2" font-weight="700" fill="#111827">SP108 全套 108 键 1:1 透光键帽激光镭雕矢量图 (上灯位正刻)</text>
+  <text x="14.00" y="16.2" font-size="2.7" fill="#4b5563">工艺说明：蓝色虚线框为键帽顶面定位参考(请勿雕刻)；黑色=主字符；红色=日语假名与标点(可全雕透发白光，或浅色壳做红字丝印)。比例 1:1 (1u=19.05mm)。</text>
+  <g id="SP108_All_108_Keys">
+  <rect x="95.39" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="104.49" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Esc</text>
+  <rect x="133.49" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="136.09" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="142.59" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F1</text>
+  <rect x="152.54" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="155.14" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="161.64" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F2</text>
+  <rect x="171.59" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="174.19" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="180.69" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F3</text>
+  <rect x="190.64" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="193.24" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="199.74" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F4</text>
+  <rect x="219.21" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="221.81" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="228.31" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F5</text>
+  <rect x="238.26" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="240.86" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="247.36" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F6</text>
+  <rect x="257.31" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="259.91" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="266.41" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F7</text>
+  <rect x="276.36" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="278.96" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="285.46" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F8</text>
+  <rect x="304.94" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="307.54" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="314.04" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F9</text>
+  <rect x="323.99" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="326.59" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="333.09" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F10</text>
+  <rect x="343.04" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="345.64" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="352.14" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F11</text>
+  <rect x="362.09" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="364.69" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="371.19" y="33.27" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">F12</text>
+  <rect x="385.90" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="388.50" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="395.00" y="33.27" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">PrtSc</text>
+  <rect x="404.95" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="407.55" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="414.05" y="33.27" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">ScrLk</text>
+  <rect x="424.00" y="24.43" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="426.60" y="27.03" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="433.10" y="33.27" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Pause</text>
+  <rect x="14.43" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="17.03" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="23.53" y="56.30" text-anchor="middle" font-size="2.70" font-weight="600" fill="#000000">Num</text>
+  <text x="23.53" y="60.72" text-anchor="middle" font-size="2.70" font-weight="600" fill="#000000">Lock</text>
+  <rect x="33.47" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="36.07" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="42.57" y="57.08" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">*</text>
+  <rect x="52.53" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="55.13" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="61.63" y="57.08" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">/</text>
+  <rect x="71.58" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="74.17" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="80.67" y="58.12" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">BS</text>
+  <rect x="95.39" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="99.19" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">~</text>
+  <text x="99.19" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">`</text>
+  <rect x="114.44" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="117.04" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="118.24" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">!</text>
+  <text x="118.24" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">1</text>
+  <text x="128.94" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ぬ</text>
+  <rect x="133.49" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="136.09" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="137.29" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">@</text>
+  <text x="137.29" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">2</text>
+  <text x="147.99" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ふ</text>
+  <rect x="152.54" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="155.14" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="156.34" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">#</text>
+  <text x="156.34" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">3</text>
+  <text x="167.04" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ぁ</text>
+  <text x="167.04" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">あ</text>
+  <rect x="171.59" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="174.19" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="175.39" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">$</text>
+  <text x="175.39" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">4</text>
+  <text x="186.09" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ぅ</text>
+  <text x="186.09" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">う</text>
+  <rect x="190.64" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="193.24" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="194.44" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">%</text>
+  <text x="194.44" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">5</text>
+  <text x="205.14" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ぇ</text>
+  <text x="205.14" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">え</text>
+  <rect x="209.69" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="212.29" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="213.49" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">^</text>
+  <text x="213.49" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">6</text>
+  <text x="224.19" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ぉ</text>
+  <text x="224.19" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">お</text>
+  <rect x="228.74" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="231.34" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="232.54" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">&amp;</text>
+  <text x="232.54" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">7</text>
+  <text x="243.24" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ゃ</text>
+  <text x="243.24" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">や</text>
+  <rect x="247.79" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="250.39" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="251.59" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">*</text>
+  <text x="251.59" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">8</text>
+  <text x="262.29" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ゅ</text>
+  <text x="262.29" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ゆ</text>
+  <rect x="266.84" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="269.44" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="270.64" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">(</text>
+  <text x="270.64" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">9</text>
+  <text x="281.34" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ょ</text>
+  <text x="281.34" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">よ</text>
+  <rect x="285.89" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="288.49" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="289.69" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">)</text>
+  <text x="289.69" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">0</text>
+  <text x="300.39" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">を</text>
+  <text x="300.39" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">わ</text>
+  <rect x="304.94" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="307.54" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="308.74" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">_</text>
+  <text x="308.74" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">-</text>
+  <text x="319.44" y="54.84" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ー</text>
+  <text x="319.44" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ほ</text>
+  <rect x="323.99" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="326.59" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="327.79" y="54.94" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">+</text>
+  <text x="327.79" y="60.04" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">=</text>
+  <text x="338.49" y="60.04" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">へ</text>
+  <rect x="343.04" y="48.24" width="37.25" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="345.64" y="50.84" width="32.05" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="361.66" y="57.08" text-anchor="middle" font-size="2.60" font-weight="600" fill="#000000">Backspace</text>
+  <rect x="385.90" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="388.50" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="395.00" y="57.08" text-anchor="middle" font-size="2.60" font-weight="600" fill="#000000">Insert</text>
+  <rect x="404.95" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="407.55" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="414.05" y="57.08" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Home</text>
+  <rect x="424.00" y="48.24" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="426.60" y="50.84" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="433.10" y="57.08" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">PgUp</text>
+  <rect x="14.43" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="17.03" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="23.53" y="76.13" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">-</text>
+  <rect x="33.47" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="36.07" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="42.57" y="76.13" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">7</text>
+  <rect x="52.53" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="55.13" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="61.63" y="76.13" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">8</text>
+  <rect x="71.58" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="74.17" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="80.67" y="76.13" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">9</text>
+  <rect x="95.39" y="67.29" width="27.73" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="69.89" width="22.53" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="109.25" y="76.13" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Tab</text>
+  <rect x="123.96" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="126.56" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="127.76" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">Q</text>
+  <text x="138.46" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">た</text>
+  <rect x="143.01" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="145.61" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="146.81" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">W</text>
+  <text x="157.51" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">て</text>
+  <rect x="162.06" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="164.66" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="165.86" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">E</text>
+  <text x="176.56" y="73.89" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">ぃ</text>
+  <text x="176.56" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">い</text>
+  <rect x="181.11" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="183.71" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="184.91" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">R</text>
+  <text x="195.61" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">す</text>
+  <rect x="200.16" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="202.76" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="203.96" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">T</text>
+  <text x="214.66" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">か</text>
+  <rect x="219.21" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="221.81" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="223.01" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">Y</text>
+  <text x="233.71" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ん</text>
+  <rect x="238.26" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="240.86" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="242.06" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">U</text>
+  <text x="252.76" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">な</text>
+  <rect x="257.31" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="259.91" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="261.11" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">I</text>
+  <text x="271.81" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">に</text>
+  <rect x="276.36" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="278.96" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="280.16" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">O</text>
+  <text x="290.86" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ら</text>
+  <rect x="295.41" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="298.01" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="299.21" y="73.99" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">P</text>
+  <text x="309.91" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">せ</text>
+  <rect x="314.46" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="317.06" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="318.26" y="73.99" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">{</text>
+  <text x="318.26" y="79.09" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">[</text>
+  <text x="328.96" y="73.89" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">「</text>
+  <text x="328.96" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">゛</text>
+  <rect x="333.51" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="336.11" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="337.31" y="73.99" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">}</text>
+  <text x="337.31" y="79.09" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">]</text>
+  <text x="348.01" y="73.89" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">」</text>
+  <text x="348.01" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">゜</text>
+  <rect x="352.56" y="67.29" width="27.73" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="355.16" y="69.89" width="22.53" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="356.36" y="73.99" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">|</text>
+  <text x="356.36" y="79.09" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">\</text>
+  <text x="376.59" y="79.09" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">む</text>
+  <rect x="385.90" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="388.50" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="395.00" y="76.13" text-anchor="middle" font-size="2.60" font-weight="600" fill="#000000">Delete</text>
+  <rect x="404.95" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="407.55" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="414.05" y="76.13" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">End</text>
+  <rect x="424.00" y="67.29" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="426.60" y="69.89" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="433.10" y="76.13" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">PgDn</text>
+  <rect x="14.43" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="17.03" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="23.53" y="95.18" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">+</text>
+  <rect x="33.47" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="36.07" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="42.57" y="95.18" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">4</text>
+  <rect x="52.53" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="55.13" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="61.63" y="95.18" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">5</text>
+  <rect x="71.58" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="74.17" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="80.67" y="95.18" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">6</text>
+  <rect x="95.39" y="86.34" width="32.49" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="88.94" width="27.29" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="111.63" y="95.18" text-anchor="middle" font-size="2.60" font-weight="600" fill="#000000">Caps Lock</text>
+  <rect x="128.73" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="131.33" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="132.53" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">A</text>
+  <text x="143.23" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ち</text>
+  <rect x="147.78" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="150.38" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="151.57" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">S</text>
+  <text x="162.28" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">と</text>
+  <rect x="166.83" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="169.43" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="170.62" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">D</text>
+  <text x="181.33" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">し</text>
+  <rect x="185.88" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="188.48" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="189.68" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">F</text>
+  <text x="200.38" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">は</text>
+  <rect x="204.93" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="207.53" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="208.72" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">G</text>
+  <text x="219.43" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">き</text>
+  <rect x="223.98" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="226.58" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="227.78" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">H</text>
+  <text x="238.48" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">く</text>
+  <rect x="243.03" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="245.63" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="246.83" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">J</text>
+  <text x="257.52" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ま</text>
+  <rect x="262.07" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="264.68" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="265.88" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">K</text>
+  <text x="276.57" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">の</text>
+  <rect x="281.12" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="283.73" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="284.93" y="93.04" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">L</text>
+  <text x="295.62" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">り</text>
+  <rect x="300.18" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="302.78" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="303.98" y="93.04" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">:</text>
+  <text x="303.98" y="98.14" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">;</text>
+  <text x="314.68" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">れ</text>
+  <rect x="319.23" y="86.34" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="321.83" y="88.94" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="323.03" y="93.04" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">&quot;</text>
+  <text x="323.03" y="98.14" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">&#x27;</text>
+  <text x="333.73" y="98.14" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">け</text>
+  <rect x="338.28" y="86.34" width="42.01" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="340.88" y="88.94" width="36.81" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="359.28" y="95.18" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Enter</text>
+  <rect x="14.43" y="105.39" width="18.20" height="37.25" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="17.03" y="107.99" width="13.00" height="32.05" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="23.53" y="123.37" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Enter</text>
+  <rect x="33.47" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="36.07" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="42.57" y="114.23" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">1</text>
+  <rect x="52.53" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="55.13" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="61.63" y="114.23" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">2</text>
+  <rect x="71.58" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="74.17" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="80.67" y="114.23" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">3</text>
+  <rect x="95.39" y="105.39" width="42.01" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="107.99" width="36.81" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="116.39" y="114.23" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Shift</text>
+  <rect x="138.25" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="140.85" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="142.05" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">Z</text>
+  <text x="152.75" y="111.99" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">っ</text>
+  <text x="152.75" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">つ</text>
+  <rect x="157.30" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="159.90" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="161.10" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">X</text>
+  <text x="171.80" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">さ</text>
+  <rect x="176.35" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="178.95" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="180.15" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">C</text>
+  <text x="190.85" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">そ</text>
+  <rect x="195.40" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="198.00" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="199.20" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">V</text>
+  <text x="209.90" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ひ</text>
+  <rect x="214.45" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="217.05" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="218.25" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">B</text>
+  <text x="228.95" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">こ</text>
+  <rect x="233.50" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="236.10" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="237.30" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">N</text>
+  <text x="248.00" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">み</text>
+  <rect x="252.55" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="255.15" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="256.35" y="112.09" text-anchor="start" font-size="3.80" font-weight="600" fill="#000000">M</text>
+  <text x="267.05" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">も</text>
+  <rect x="271.60" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="274.20" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="275.40" y="112.09" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">&lt;</text>
+  <text x="275.40" y="117.19" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">,</text>
+  <text x="286.10" y="111.99" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">、</text>
+  <text x="286.10" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">ね</text>
+  <rect x="290.65" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="293.25" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="294.45" y="112.09" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">&gt;</text>
+  <text x="294.45" y="117.19" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">.</text>
+  <text x="305.15" y="111.99" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">。</text>
+  <text x="305.15" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">る</text>
+  <rect x="309.70" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="312.30" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="313.50" y="112.09" text-anchor="start" font-size="3.00" font-weight="600" fill="#000000">?</text>
+  <text x="313.50" y="117.19" text-anchor="start" font-size="3.1" font-weight="600" fill="#000000">/</text>
+  <text x="324.20" y="111.99" text-anchor="end" font-size="2.7" font-weight="500" fill="#dc2626">・</text>
+  <text x="324.20" y="117.19" text-anchor="end" font-size="2.8" font-weight="500" fill="#dc2626">め</text>
+  <rect x="328.75" y="105.39" width="51.54" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="331.35" y="107.99" width="46.34" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="354.52" y="114.23" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Shift</text>
+  <rect x="404.95" y="105.39" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="407.55" y="107.99" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="414.05" y="114.23" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">↑</text>
+  <rect x="33.47" y="124.44" width="37.25" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="36.07" y="127.04" width="32.05" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="52.10" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">0</text>
+  <rect x="71.58" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="74.17" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="80.67" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">.</text>
+  <rect x="95.39" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="97.99" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="106.87" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Alt</text>
+  <rect x="119.20" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="121.80" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="130.68" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Win</text>
+  <rect x="143.01" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="145.61" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="154.49" y="134.32" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">無変換</text>
+  <rect x="166.83" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="169.43" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="178.31" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
+  <rect x="190.64" y="124.44" width="56.30" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="193.24" y="127.04" width="51.10" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <rect x="211.79" y="132.50" width="14.00" height="0.70" rx="0.35" fill="#9ca3af"/>
+  <text x="218.79" y="137.96" text-anchor="middle" font-size="2.0" fill="#6b7280">(可选透光细条 / 也可留纯白无刻)</text>
+  <rect x="247.79" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="250.39" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="259.27" y="134.32" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">変換</text>
+  <rect x="271.60" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="274.20" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="280.70" y="132.50" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">カタカナ</text>
+  <text x="280.70" y="136.92" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">ひらがな</text>
+  <rect x="290.65" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="293.25" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="302.13" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
+  <rect x="314.46" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="317.06" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="323.56" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Fn</text>
+  <rect x="333.51" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="336.11" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="344.99" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Menu</text>
+  <rect x="357.33" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="359.93" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="368.81" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Alt</text>
+  <rect x="385.90" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="388.50" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="395.00" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">←</text>
+  <rect x="404.95" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="407.55" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="414.05" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">↓</text>
+  <rect x="424.00" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="426.60" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="433.10" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">→</text>
+  </g>
+  <text x="14.00" y="160.56" font-size="2.6" fill="#6b7280">淘宝 OEM/原厂行高核对：最底两排=淘宝R1(空格3u/無変換1.25u/変換1.25u/かな1u/Fn1u) | ASD排=淘宝R2(左+1u) | QWE排=淘宝R3(左-1u) | 数字与F排=淘宝R4(左BS1u)</text>
+</svg>
