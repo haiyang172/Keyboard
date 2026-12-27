@@ -1,0 +1,67 @@
+/*
+ * SP108-ZMK Devicetree Skeleton (Raytac MDBT50Q-1MV2 / nRF52840)
+ * Authoritative Pinout: docs/PRD-SP108.md Section 3.2 (RF-safe, 0 pin conflicts)
+ */
+
+/ {
+    ext_power: ext-power {
+        compatible = "zmk,ext-power-generic";
+        control-gpios = <&gpio0 13 GPIO_ACTIVE_HIGH>; /* EN_RGB -> TPS22918 (100k pulldown) */
+    };
+
+    vbatt: vbatt {
+        compatible = "zmk,battery-voltage-divider";
+        io-channels = <&adc 0>; /* P0.02 / AIN0 via 1M / 1M divider (2.1 uA) */
+        output-ohms = <1000000>;
+        full-ohms = <2000000>;
+    };
+
+    left_encoder: encoder_left {
+        compatible = "alps,ec11";
+        a-gpios = <&gpio0 11 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&gpio0 12 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        steps = <80>;
+        status = "okay";
+    };
+
+    sensors: sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&left_encoder>;
+        triggers-per-rotation = <20>;
+    };
+
+    kscan0: kscan {
+        compatible = "zmk,kscan-gpio-matrix";
+        diode-direction = "col2row";
+        wakeup-source;
+        /* Left half R0-R5 (P0.14,15,16,19,21,22) + Right half R6-R11 (P0.23,24,25,26,27, P1.00) */
+        row-gpios =
+            <&gpio0 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 16 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 19 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 21 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 22 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 23 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 24 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 25 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 26 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio0 27 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+            <&gpio1 0  (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+        /* Shared 11 Columns C0-C10 (P1.01-07, P1.10-13) */
+        col-gpios =
+            <&gpio1 1  GPIO_ACTIVE_HIGH>, <&gpio1 2  GPIO_ACTIVE_HIGH>,
+            <&gpio1 3  GPIO_ACTIVE_HIGH>, <&gpio1 4  GPIO_ACTIVE_HIGH>,
+            <&gpio1 5  GPIO_ACTIVE_HIGH>, <&gpio1 6  GPIO_ACTIVE_HIGH>,
+            <&gpio1 7  GPIO_ACTIVE_HIGH>, <&gpio1 10 GPIO_ACTIVE_HIGH>,
+            <&gpio1 11 GPIO_ACTIVE_HIGH>, <&gpio1 12 GPIO_ACTIVE_HIGH>,
+            <&gpio1 13 GPIO_ACTIVE_HIGH>;
+    };
+};
+
+/*
+ * High-speed peripherals (all on Nordic RF-safe high-drive pins):
+ *   - I2C0 (0.91" SSD1306 OLED): SDA = P0.17, SCL = P0.20 (2.2k pullups to 3V3)
+ *   - SPIM3 (108x SK6812 MINI-E): MOSI = P0.06 -> SN74LV1T34 -> LED chain (chain-length = <108>)
+ *   - Unused spare SPIM3 dummy pins: SCK = P0.07, MISO = P0.08
+ */

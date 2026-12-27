@@ -201,8 +201,12 @@ def main():
     switches = parse_switches()
     assert len(switches) == 108, f"Expected 108 switches, got {len(switches)}"
 
-    base_dir = r"d:\keyboard"
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    case_dir = os.path.dirname(script_dir)
+    base_dir = os.path.dirname(os.path.dirname(case_dir))
+    dxf_dir = os.path.join(case_dir, "dxf")
     os.makedirs(os.path.join(base_dir, "layout"), exist_ok=True)
+    os.makedirs(dxf_dir, exist_ok=True)
     with open(os.path.join(base_dir, "layout", "sp108-kle.json"), "w", encoding="utf-8") as f:
         json.dump(KLE_ROWS, f, indent=2)
 
@@ -214,7 +218,7 @@ def main():
     # OLED clearance cutout on plate (39 x 14 mm) & EC11 clearance hole (dia 15 mm)
     plate.rect(OLED_CX - 19.5, OLED_CY - 7.0, OLED_CX + 19.5, OLED_CY + 7.0, r=1.0, layer="CUTOUTS")
     plate.circle(KNOB_CX, KNOB_CY, 7.5, layer="CUTOUTS")
-    plate.save(os.path.join(base_dir, "hardware", "case", "sp108_plate.dxf"))
+    plate.save(os.path.join(dxf_dir, "sp108_plate.dxf"))
 
     # 2. PCB Outline & Reference DXF (for KiCad Edge.Cuts + placement reference)
     pcb = DxfWriter()
@@ -231,9 +235,9 @@ def main():
     pcb.rect(0.0, -29.0, 7.0, -15.0, r=0.0, layer="COMPONENT_REFS")
     # Battery JST-PH 2P connector reference at rear of battery bay (X=235..265, Y=-5..+4)
     pcb.rect(244.0, -3.5, 256.0, 3.5, r=0.0, layer="COMPONENT_REFS")
-    # nRF52840 antenna keepout zone in Esc-F1 gap (X: 100.01 -> 119.06, Y: -6.0 -> +5.0)
-    pcb.rect(5.25 * U, -6.0, 6.25 * U, 5.0, r=0.0, layer="ANTENNA_KEEPOUT")
-    pcb.save(os.path.join(base_dir, "hardware", "case", "sp108_pcb_outline.dxf"))
+    # MDBT50Q-1MV2 (nRF52840) ceramic antenna keepout at unobstructed right edge above arrows (all 4 layers!)
+    pcb.rect(W_KEY - 14.0, -78.0, W_KEY, -60.0, r=0.0, layer="ANTENNA_KEEPOUT")
+    pcb.save(os.path.join(dxf_dir, "sp108_pcb_outline.dxf"))
 
     # 3. Case Master Sketch DXF (Outer boundary, inner cavity, Gasket pockets, 9 top windows, 10 M2.5 screws)
     case = DxfWriter()
@@ -294,7 +298,7 @@ def main():
         case.circle(sx, sy, 2.75, layer="SCREW_M25_CBORE")       # dia 5.50 mm head counterbore
         case.circle(sx, sy, 1.725, layer="SCREW_M25_INSERT")     # dia 3.45 mm Top Case heat-set insert
 
-    case.save(os.path.join(base_dir, "hardware", "case", "sp108_case_master.dxf"))
+    case.save(os.path.join(dxf_dir, "sp108_case_master.dxf"))
     print("Generated 3 DXFs + sp108-kle.json successfully.")
 
 

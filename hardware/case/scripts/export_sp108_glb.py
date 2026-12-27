@@ -194,7 +194,10 @@ def main():
     knob, oled_glass, oled_active = build_knob_and_oled_meshes()
     kc_white, kc_yellow, kc_cyan = build_keycap_meshes(switches)
 
-    out_path = r"d:\keyboard\hardware\case\sp108_full_assembly.glb"
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    preview_dir = os.path.join(os.path.dirname(script_dir), "preview")
+    os.makedirs(preview_dir, exist_ok=True)
+    out_path = os.path.join(preview_dir, "sp108_full_assembly.glb")
     save_glb(out_path, [
         ("Top_Case",          [0.88, 0.89, 0.90, 1.0], 0.05, 0.45, top_case),
         ("Bottom_Case",       [0.20, 0.22, 0.26, 1.0], 0.10, 0.50, bot_case),

@@ -9,7 +9,7 @@ import struct
 import sys
 import zlib
 
-sys.path.insert(0, r"d:\keyboard\hardware\case")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_3d_models import (
     D_KEY, KNOB_CX, KNOB_CY, Mesh3D, OLED_CX, OLED_CY, SCREW_CENTERS, TAB_EXT, TAB_W, TAB_XS, U, W_KEY, X_MID,
     build_bottom_case_mesh, build_pcb_mesh, build_plate_mesh, build_top_case_mesh,
@@ -326,10 +326,12 @@ def render_exploded_png(path, parts):
 
 
 def main():
-    out_dir = r"d:\keyboard\hardware\case"
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    preview_dir = os.path.join(os.path.dirname(script_dir), "preview")
+    os.makedirs(preview_dir, exist_ok=True)
     parts = build_exploded_parts()
-    glb_path = os.path.join(out_dir, "sp108_exploded_assembly.glb")
-    png_path = os.path.join(out_dir, "sp108_exploded_diagram.png")
+    glb_path = os.path.join(preview_dir, "sp108_exploded_assembly.glb")
+    png_path = os.path.join(preview_dir, "sp108_exploded_diagram.png")
     save_glb(glb_path, parts)
     print("Exported exploded GLB:", glb_path, os.path.getsize(glb_path), "bytes")
     render_exploded_png(png_path, parts)

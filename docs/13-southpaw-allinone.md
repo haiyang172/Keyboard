@@ -17,7 +17,7 @@
 | PCB 数量 | 主板 + Pogo 小板 + 多个模块板 | **仅 1 块主板 PCB + 1 块 FR4 定位板** |
 | 芯片种类 | RP2040 + nRF52840 + 多颗 CH32V003 | **仅 RP2040 + nRF52840**（少学一种芯片和工具链） |
 | 砍掉的器件 | CH32V003、WCH-LinkE、6-Pin 磁吸连接器、SY6280 限流芯片、N52 对接磁铁、JST 转接线 | **全部砍掉，立省 ¥150–250 且彻底消灭接触不良风险** |
-| 开发阶段 | 7 个阶段 | **直接跳过阶段 2（[04-phase2-module-bus.md](04-phase2-module-bus.md) 作废）**，省 2–3 个周末 |
+| 开发阶段 | 7 个阶段 | **直接跳过阶段 2（[archive/04-phase2-module-bus.md](archive/04-phase2-module-bus.md) 作废）**，省 2–3 个周末 |
 | OLED 连接 | 经磁吸触点热插拔 | **直接焊/插在主板上（GP2/GP3）**，开机即亮不用做热插拔恢复 |
 
 ---
@@ -186,7 +186,7 @@ MOUSEKEY_ENABLE = no        # 禁止暴露鼠标 HID 接口，避免触发 Vangu
 ### 6.2 `keymap.c`（`12 × 11` 完整四层 + 叠加层记忆）
 
 - **层 0（基础层）**：美式符号 + 顺手底排（`無変換` = 拇指 Fn，`変換` = 单击退格/按住 Fn，`かな` = `Win+Space` 切输入法）。
-- **层 1（日文叠加层）**：`Fn + N` 一键开关（断电记忆），底排恢复原生 `INT5 / INT4 / INT2`（配合 [10-jis-layout.md](10-jis-layout.md) §6–§7 在日文系统下使用）。
+- **层 1（日文叠加层）**：`Fn + N` 一键开关（断电记忆），底排恢复原生 `INT5 / INT4 / INT2`（配合 [references/10-jis-layout.md](references/10-jis-layout.md) §6–§7 在日文系统下使用）。
 - **层 2（macOS 叠加层）**：`Fn + M` 一键开关（断电记忆），对调 `Win/Ctrl`，`無変換/変換` 变 Mac `英数/かな`。
 - **层 3（Fn 层）**：`Fn + Q/W/E` 切蓝牙 1/2/3（长按 3 秒配对）、`Fn + R` 2.4G 对码、`Fn + A~G` 调灯、`Fn + 旋钮` 调灯光亮度。
 - **层 4、5**：空层留给 Vial 自由自定义。
@@ -345,11 +345,11 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
 
 ---
 
-## 8. 现在按什么顺序一步步做？（精简后的 6 步路线）
+## 8. 后续实施路线（注：主控现已升级为单芯 `nRF52840 + ZMK`，请以 [PRD-SP108.md](PRD-SP108.md) 与 [17-sp108-nrf52840-zmk.md](17-sp108-nrf52840-zmk.md) 为准！）
 
-1. **阶段 1（[03-phase1-wired-qmk.md](03-phase1-wired-qmk.md)）**：买一块 Pico + 几个轴 + 1 个 EC11 + 1 块 0.91" OLED，在面包板上跑通有线 QMK + Vial + OLED 显示。
-2. ***(直接跳过 04 号模块化文档！)***
-3. **阶段 2（[05-phase3-wireless.md](05-phase3-wireless.md)）**：加入 nRF52840 开发板和 USB Dongle，跑通蓝牙 3 设备 + 2.4G + 有线切换（记得按 [10-jis-layout.md](10-jis-layout.md) §7 把无线 HID 描述符改成 `0x00–0xFF`）。
-4. **阶段 3（[06-phase4-power.md](06-phase4-power.md)）**：验证电池充电、电源开关和 `< 100 µA` 深休眠按旋钮唤醒。
-5. **阶段 4（[07-phase5-pcb.md](07-phase5-pcb.md)）**：按本文 §3–§5 在 KiCad 导入 `sp108-kle.json` 画一体式 4 层主板和 1.5 mm FR4 定位板，发嘉立创打样 + 基础库 SMT（108 颗二极管和灯全让机器贴！）。
-6. **阶段 5–6（[08](08-phase6-case.md) & [09](09-phase7-assembly-test.md)）**：定制一体外壳，完成首次上电、镊子测完 108 键后装轴装键帽收工！
+*(以下保留原始分阶段参考链接)*：
+1. 早期有线 QMK 原型参考：[archive/03-phase1-wired-qmk.md](archive/03-phase1-wired-qmk.md)
+2. 早期双芯无线参考：[archive/05-phase3-wireless.md](archive/05-phase3-wireless.md) & 日文系统设置：[references/10-jis-layout.md](references/10-jis-layout.md)
+3. 电源与休眠电流测量：[references/06-phase4-power.md](references/06-phase4-power.md)
+4. KiCad PCB 布线规范：[references/07-phase5-pcb.md](references/07-phase5-pcb.md)
+5. 外壳参考与整机上电验收：[archive/08-phase6-case.md](archive/08-phase6-case.md)、[15-sp108-assembly-guide.md](15-sp108-assembly-guide.md) & [references/09-phase7-assembly-test.md](references/09-phase7-assembly-test.md)

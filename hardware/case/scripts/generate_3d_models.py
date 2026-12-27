@@ -964,7 +964,12 @@ draw();
 
 
 def main():
-    out_dir = r"d:\keyboard\hardware\case"
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    case_dir = os.path.dirname(script_dir)
+    stl_dir = os.path.join(case_dir, "stl")
+    preview_dir = os.path.join(case_dir, "preview")
+    os.makedirs(stl_dir, exist_ok=True)
+    os.makedirs(preview_dir, exist_ok=True)
     switches = parse_switches()
 
     plate = build_plate_mesh(switches)
@@ -980,13 +985,13 @@ def main():
     ok5 = slider_cap.verify_manifold("Switch_Slider_Cap")
     assert ok1 and ok2 and ok3 and ok4 and ok5, "Manifold verification failed!"
 
-    plate.save_binary_stl(os.path.join(out_dir, "sp108_plate.stl"))
-    top_case.save_binary_stl(os.path.join(out_dir, "sp108_top_case.stl"))
-    bot_case.save_binary_stl(os.path.join(out_dir, "sp108_bottom_case.stl"))
-    slider_cap.save_binary_stl(os.path.join(out_dir, "sp108_switch_slider.stl"))
+    plate.save_binary_stl(os.path.join(stl_dir, "sp108_plate.stl"))
+    top_case.save_binary_stl(os.path.join(stl_dir, "sp108_top_case.stl"))
+    bot_case.save_binary_stl(os.path.join(stl_dir, "sp108_bottom_case.stl"))
+    slider_cap.save_binary_stl(os.path.join(stl_dir, "sp108_switch_slider.stl"))
 
     export_html_viewer(
-        os.path.join(out_dir, "sp108_3d_preview.html"),
+        os.path.join(preview_dir, "sp108_3d_preview.html"),
         [
             ("上壳 Top_Case", [0.85, 0.87, 0.90], top_case, 1.3),
             ("定位板 Plate_FR4 (1.5mm)", [0.83, 0.68, 0.28], plate, 0.45),

@@ -11,14 +11,15 @@
 不会用 Fusion 360 完全没关系！你现在有 **3 种零门槛方式** 直接拿到模型：
 
 1. **直接在浏览器里 360° 看 3D 装配与爆炸图（免装任何软件）**：
-   - 双击打开 **[sp108_3d_preview.html](file:///d:/keyboard/hardware/case/sp108_3d_preview.html)**，鼠标左键旋转、滚轮缩放、拖动滑块即可展开爆炸分解图查看上壳、定位板、PCB、底壳！
-2. **现成可 3D 打印的 100% 封闭流形 `.stl` 文件（可直接发嘉立创三维猴或切片软件）**：
-   - 上壳：**[sp108_top_case.stl](file:///d:/keyboard/hardware/case/sp108_top_case.stl)**
-   - 底壳（带 6° 倾角平底）：**[sp108_bottom_case.stl](file:///d:/keyboard/hardware/case/sp108_bottom_case.stl)**
-   - 定位板：**[sp108_plate.stl](file:///d:/keyboard/hardware/case/sp108_plate.stl)**（嘉立创打样 FR4 定位板则发 `sp108_plate.dxf`）
+   - 双击打开 **[`sp108_3d_preview.html`](../hardware/case/preview/sp108_3d_preview.html)**，鼠标左键旋转、滚轮缩放、拖动滑块即可展开爆炸分解图查看上壳、定位板、PCB、底壳！
+2. **现成可 3D 打印的 100% 封闭流形 `.stl` 文件（可直接发 JLC3DP 打印或切片软件）**：
+   - 上壳：**[`sp108_top_case.stl`](../hardware/case/stl/sp108_top_case.stl)**
+   - 底壳（带 6° 倾角平底）：**[`sp108_bottom_case.stl`](../hardware/case/stl/sp108_bottom_case.stl)**
+   - 左侧开关拨帽：**[`sp108_switch_slider.stl`](../hardware/case/stl/sp108_switch_slider.stl)**
+   - 定位板：**[`sp108_plate.stl`](../hardware/case/stl/sp108_plate.stl)**（JLCPCB 打样 FR4 定位板则发 [`sp108_plate.dxf`](../hardware/case/dxf/sp108_plate.dxf)）
 3. **在 Fusion 360 里「一键自动画出完整可编辑实体」（不用装第三方插件，用官方内置脚本功能）**：
    - 打开 Fusion 360（保持一个空白新文档）→ 按快捷键 **`Shift + S`**（打开“脚本和附加模块 / Scripts and Add-Ins”）；
-   - 点击“我的脚本 (My Scripts)”旁边的绿色 **`+` 号** → 选择文件夹：`d:\keyboard\hardware\case\fusion_sp108_generator`；
+   - 点击“我的脚本 (My Scripts)”旁边的绿色 **`+` 号** → 选择仓库中的 `hardware/case/fusion_sp108_generator` 文件夹；
    - 选中列表里出现的 **`fusion_sp108_generator`** → 点 **`运行 (Run)`**！
    - 等 3~5 秒，Fusion 360 就会自动把 `Top_Case`、`Bottom_Case`、`Plate_FR4`、`PCB_Ref` 四个完整的参数化 CAD 实体全部画好（之后你想在 Fusion 里随便加圆角、刻自己的名字或导出 `.step` 都可以）！
 
@@ -28,13 +29,13 @@
 
 ## 1. 为 Fusion 360 专门优化好的 3 份 DXF 基准图
 
-我已经针对 Fusion 360 的草图识别规则优化了 `d:\keyboard\hardware\case\` 下的 3 份 DXF（去掉了会把圆孔切成四瓣的十字辅助线，并将螺丝孔拆成了独立闭环图层）：
+我已经针对 Fusion 360 的草图识别规则优化了 `hardware/case/dxf/` 下的 3 份 DXF（去掉了会把圆孔切成四瓣的十字辅助线，并将螺丝孔拆成了独立闭环图层）：
 
 | 文件 | Fusion 360 用途 |
 | :--- | :--- |
-| **[sp108_case_master.dxf](file:///d:/keyboard/hardware/case/sp108_case_master.dxf)** | **外壳总草图**（含 9 个独立图层，导入时选 **“每个图层一个草图”**，左侧浏览器会自动生成 9 张干净草图，点选轮廓零干扰！） |
-| **[sp108_plate.dxf](file:///d:/keyboard/hardware/case/sp108_plate.dxf)** | **1.5 mm FR4 定位板图纸**（导入拉伸 `-1.50 mm` 即可做总装剖面检查，后期可直接发嘉立创打样） |
-| **[sp108_pcb_outline.dxf](file:///d:/keyboard/hardware/case/sp108_pcb_outline.dxf)** | **PCB 板框与元件中心基准**（导入拉伸 `-1.60 mm` 当虚拟 PCB 检查干涉；后期直接导进 KiCad `Edge.Cuts`） |
+| **[`sp108_case_master.dxf`](../hardware/case/dxf/sp108_case_master.dxf)** | **外壳总草图**（含 9 个独立图层，导入时选 **“每个图层一个草图”**，左侧浏览器会自动生成 9 张干净草图，点选轮廓零干扰！） |
+| **[`sp108_plate.dxf`](../hardware/case/dxf/sp108_plate.dxf)** | **1.5 mm FR4 定位板图纸**（导入拉伸 `-1.50 mm` 即可做总装剖面检查，后期可直接发 JLCPCB 打样） |
+| **[`sp108_pcb_outline.dxf`](../hardware/case/dxf/sp108_pcb_outline.dxf)** | **PCB 板框与元件中心基准**（导入拉伸 `-1.60 mm` 当虚拟 PCB 检查干涉；后期直接导进 KiCad `Edge.Cuts`） |
 
 ---
 
@@ -86,7 +87,7 @@
 ### 第 1 步：一键导入分层草图（`每个图层一个草图`）
 1. 顶部工具栏点 **插入 (Insert) → 插入 DXF (Insert DXF)**。
 2. **平面**：点选原点里的水平 **`XY` 平面**（红绿轴所在平面）。
-3. **选择 DXF 文件**：选中 `d:\keyboard\hardware\case\sp108_case_master.dxf`。
+3. **选择 DXF 文件**：选中 `hardware/case/dxf/sp108_case_master.dxf`。
 4. 在右侧弹出面板中：
    - **单位**：选 **`毫米 (Millimeter)`**；
    - **导入模式**：**务必改为 `每个图层一个草图 (One Sketch Per Layer)`**！

@@ -2,7 +2,7 @@
 
 > **一体式左置全尺寸（Southpaw Full-Size）· 日式底排 (`3u` 空格 + `無変換/変換/かな`) · 最左上角旋钮 & 0.91" OLED · 上灯位苹果风正刻透光 · 单芯 `nRF52840` (`MDBT50Q-1MV2`) + ZMK 无线开源键盘**
 
-![SP108 13层爆炸拆解图](hardware/case/sp108_exploded_diagram.png)
+![SP108 13层爆炸拆解图](hardware/case/preview/sp108_exploded_diagram.png)
 
 ---
 
@@ -40,12 +40,21 @@
 ├── CONTRIBUTING.md                        # 多人协作与 PR 审查规范
 ├── docs/
 │   ├── PRD-SP108.md                       # ★ 权威完整需求文档 (v1.0)
-│   ├── 17-sp108-nrf52840-zmk.md           # ★ 单芯 nRF52840 + ZMK 架构与淘宝/Etsy 键帽指南
+│   ├── 17-sp108-nrf52840-zmk.md           # ★ 单芯 nRF52840 + ZMK 架构与键帽攻略
 │   ├── 16-bom-cost-audit.md               # ★ 完整 BOM、LCSC 编号、成本与工程审计
 │   ├── 15-sp108-assembly-guide.md         # 13 层拆解图与组装教程
 │   ├── 14-cad-modeling-guide.md           # CAD 尺寸规格与 Fusion 360 建模说明
 │   ├── 13-southpaw-allinone.md            # SP108 配列与 12×11 对折双工矩阵定义
-│   └── 01..12-*.md                        # 早期迭代参考与归档文档
+│   ├── references/                        # 通用工程参考（电源/PCB布线/上电测试/JIS）
+│   └── archive/                           # 早期迭代归档（废弃模块化/双芯/v0.3）
+├── hardware/
+│   ├── pcb/                               # KiCad 主板工程目录（开发中）
+│   └── case/
+│       ├── stl/                           # 直接发 JLC3DP 打印的闭合水密 STL（含开关拨帽）
+│       ├── dxf/                           # FR4 定位板 & KiCad 板框 DXF
+│       ├── preview/                       # 拆解图、渲染图、GLB & 离线 3D 预览页
+│       ├── scripts/                       # 100% 相对路径参数化 CAD 生成脚本
+│       └── fusion_sp108_generator/        # Fusion 360 一键参数化建模脚本
 ├── layout/
 │   ├── sp108-kle.json                     # KiCad kbplacer 矩阵坐标 KLE JSON (108 键)
 │   ├── sp108-kle-legends.json             # 含 47 键日语假名/标点的视觉 KLE JSON
@@ -54,19 +63,9 @@
 │   ├── sp108_keycap_laser_template.svg    # 全套 108 键 1:1 激光镭雕矢量图
 │   ├── sp108_addon_keys_laser_template.svg# 仅 8 颗非标增补键 1:1 矢量图
 │   └── generate_keycap_laser_svg.py       # 键帽矢量图生成脚本
-├── hardware/
-│   └── case/
-│       ├── sp108_top_case.stl             # 上壳 3D 打印件（水密 2-流形已验）
-│       ├── sp108_bottom_case.stl          # 6° 底壳（含 USB-C 沉槽/左侧滑轨/隐藏仓/走线槽）
-│       ├── sp108_switch_slider.stl        # 左侧大号开关 3D 打印滑块拨帽
-│       ├── sp108_plate.stl / .dxf         # 1.5 mm FR4 Gasket 定位板
-│       ├── sp108_pcb_outline.dxf          # PCB 板框（428.63 × 124.06 mm）
-│       ├── sp108_full_assembly.glb        # 整机彩色 3D 装配模型
-│       ├── sp108_exploded_assembly.glb    # 13 层 3D 爆炸拆解模型
-│       ├── sp108_3d_preview.html          # 零依赖离线浏览器 3D 预览器
-│       ├── fusion_sp108_generator/        # Fusion 360 一键参数化建模脚本
-│       └── generate_3d_models.py          # 纯 Python 参数化 STL 生成与水密校验脚本
-└── keyboard/                              # KiCad 主板工程目录（开发中）
+└── firmware/
+    ├── README.md                          # 固件组开发入口
+    └── zmk/                               # ZMK 起始配置 (sp108.conf / sp108.dts)
 ```
 
 ---

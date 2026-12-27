@@ -6,9 +6,9 @@
 
 ## 1. 整机 13 层 3D 爆炸拆解图
 
-![SP108 13层爆炸拆解图](../hardware/case/sp108_exploded_diagram.png)
+![SP108 13层爆炸拆解图](../hardware/case/preview/sp108_exploded_diagram.png)
 
-*(除了上面这张静态拆解图，你还可以在侧边栏 CAD 视窗或浏览器里 360° 交互旋转查看 3D 爆炸拆解模型：[sp108_exploded_assembly.glb](file:///d:/keyboard/hardware/case/sp108_exploded_assembly.glb) 和 [sp108_3d_preview.html](file:///d:/keyboard/hardware/case/sp108_3d_preview.html)。)*
+*(除了上面这张静态拆解图，你还可以在侧边栏 CAD 视窗或浏览器里 360° 交互旋转查看 3D 爆炸拆解模型：[`sp108_exploded_assembly.glb`](../hardware/case/preview/sp108_exploded_assembly.glb) 和 [`sp108_3d_preview.html`](../hardware/case/preview/sp108_3d_preview.html)。)*
 
 ### 从上到下 13 层结构总清单
 
@@ -128,7 +128,7 @@
 ### 第 9 步：装旋钮帽、装 108 颗透光键帽 & 整机终验
 
 1. **装左上角金属旋钮帽**：将 `Ø19–20 mm` 旋钮帽套上 EC11 梅花/D 型轴杆（底部留 `~1.0 mm` 缝隙不要按死贴住上壳，确保按压静音有清脆段落感且旋转 360° 零摩擦）。
-2. **装 108 颗正刻透光键帽**：按 **[sp108_layout_map.html](file:///d:/keyboard/layout/sp108_layout_map.html)** 对照装好全部键帽（重点检查 3u 空格、日式底排 `無変換 / 変換 / かな`、左区竖 `2u Enter` 与 `1u + / BS`）。
+2. **装 108 颗正刻透光键帽**：按 **[`sp108_layout_map.html`](../layout/sp108_layout_map.html)** 对照装好全部键帽（重点检查 3u 空格、日式底排 `無変換 / 変換 / かな`、左区竖 `2u Enter` 与 `1u + / BS`）。
 3. **最终开灯试打**：
    - 开启背光调至纯白 35% 亮度，检查正刻字符是否均匀通透（类苹果背光质感）；
    - 右后壁暗仓插拔一次 2.4G 接收器确认磁吸顺畅；

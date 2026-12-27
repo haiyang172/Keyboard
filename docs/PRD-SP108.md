@@ -114,7 +114,7 @@ flowchart LR
 
 ### 3.4 PCB 物理布局硬约束（KiCad 组验收红线）
 
-1. **叠层与尺寸**：4 层板（`Sig / GND / PWR(VRGB+3V3) / Sig`），板厚 `1.6 mm`，外框严格导入 [`hardware/case/sp108_pcb_outline.dxf`](../hardware/case/sp108_pcb_outline.dxf)（`428.63 × 124.06 mm`）。
+1. **叠层与尺寸**：4 层板（`Sig / GND / PWR(VRGB+3V3) / Sig`），板厚 `1.6 mm`，外框严格导入 [`hardware/case/dxf/sp108_pcb_outline.dxf`](../hardware/case/dxf/sp108_pcb_outline.dxf)（`428.63 × 124.06 mm`）。
 2. **单面底贴 SMT**：所有贴片 IC、阻容、108 颗 `1N4148W`、108 颗凯华热插拔轴座、108 颗反贴 `SK6812 MINI-E` 全部放在 **底层（B.Cu）**，仅需一次钢网和经济型单面贴片。
 3. **上灯位（North-facing）**：108 颗轴体统一 LED 槽朝北（上方），热插拔轴座在下方（若最终采购键帽改为侧刻透光，则统一改下灯位）。
 4. **RGB 电源去耦**：4 层内层为 `VRGB` 铺大面积铜皮，每 2 颗 LED 配 1 颗 `100 nF` (`C14663`)，每 15 颗 LED 配 1 颗 `10 µF` (`C19702`) 防止末端压降发黄。
@@ -129,10 +129,10 @@ flowchart LR
 
 | 部件 | 关键尺寸与工艺 | 仓库权威文件 |
 | :--- | :--- | :--- |
-| **上壳 (`Top_Case`)** | `444.63 × 142.06 mm`，High-Profile 遮轴，最左上 `Ø23.5 mm` 旋钮孔 + 右侧 `26×9 mm` OLED 视窗与 `32×13×1.5 mm` 烟灰亚克力沉槽，10 个 `Ø3.45` 铜螺母盲孔 | [`hardware/case/sp108_top_case.stl`](../hardware/case/sp108_top_case.stl) |
-| **底壳 (`Bottom_Case`)** | `6°` 楔形水平底面（前高 `19.47 mm`）；**后壁正中 USB-C（`9.6×4.4 mm` 内口 + `16×8.4×深 5.5 mm` 插头沉槽）**；**左侧壁大号开关槽（`14×4.4 mm` 内槽 + `18×8.4×深 3.5 mm` 滑轨）**；右后壁隐藏接收器磁吸暗仓（`16×8×深 24 mm`）；后半厚区电池仓（`150×70×6 mm`，底厚 `≥ 3.15 mm`）+ 后侧 `30×9.5 mm` JST-PH 走线避让槽 | [`hardware/case/sp108_bottom_case.stl`](../hardware/case/sp108_bottom_case.stl) |
-| **左侧开关拨帽 (`Switch_Slider_Cap`)** | 随壳 3D 打印的 Keychron 风格外延拨帽，外露 `0.8 mm` 顺手推拨，内侧卡扣直套 PCB 侧拨开关柄 | [`hardware/case/sp108_switch_slider.stl`](../hardware/case/sp108_switch_slider.stl) |
-| **FR4 定位板 (`Plate_FR4`)** | `1.5 mm` 无铜 FR4 板（哑光黑/白），108 键 + 7 组卫星轴一体开孔 + 12 个 Gasket 凸耳 | [`hardware/case/sp108_plate.dxf`](../hardware/case/sp108_plate.dxf) / [`.stl`](../hardware/case/sp108_plate.stl) |
+| **上壳 (`Top_Case`)** | `444.63 × 142.06 mm`，High-Profile 遮轴，最左上 `Ø23.5 mm` 旋钮孔 + 右侧 `26×9 mm` OLED 视窗与 `32×13×1.5 mm` 烟灰亚克力沉槽，10 个 `Ø3.45` 铜螺母盲孔 | [`hardware/case/stl/sp108_top_case.stl`](../hardware/case/stl/sp108_top_case.stl) |
+| **底壳 (`Bottom_Case`)** | `6°` 楔形水平底面（前高 `19.47 mm`）；**后壁正中 USB-C（`9.6×4.4 mm` 内口 + `16×8.4×深 5.5 mm` 插头沉槽）**；**左侧壁大号开关槽（`14×4.4 mm` 内槽 + `18×8.4×深 3.5 mm` 滑轨）**；右后壁隐藏接收器磁吸暗仓（`16×8×深 24 mm`）；后半厚区电池仓（`150×70×6 mm`，底厚 `≥ 3.15 mm`）+ 后侧 `30×9.5 mm` JST-PH 走线避让槽 | [`hardware/case/stl/sp108_bottom_case.stl`](../hardware/case/stl/sp108_bottom_case.stl) |
+| **左侧开关拨帽 (`Switch_Slider_Cap`)** | 随壳 3D 打印的 Keychron 风格外延拨帽，外露 `0.8 mm` 顺手推拨，内侧卡扣直套 PCB 侧拨开关柄 | [`hardware/case/stl/sp108_switch_slider.stl`](../hardware/case/stl/sp108_switch_slider.stl) |
+| **FR4 定位板 (`Plate_FR4`)** | `1.5 mm` 无铜 FR4 板（哑光黑/白），108 键 + 7 组卫星轴一体开孔 + 12 个 Gasket 凸耳 | [`hardware/case/dxf/sp108_plate.dxf`](../hardware/case/dxf/sp108_plate.dxf) / [`.stl`](../hardware/case/stl/sp108_plate.stl) |
 | **推荐打印材质** | **`445 mm` 跨度严禁选普通脆性光敏树脂（易香蕉翘曲）**；强烈推荐 **JLC3DP MJF PA12 尼龙**（刚性好、哑光质感、直接热熔 `M2.5×L4×OD3.5` 黄铜螺母） | — |
 | **硬性装配净高红线** | ① PCB 顶面至上壳 OLED 止口净高仅 **`8.80 mm` → 必用 `5.0 mm` 矮排母**；② PCB 顶面至上壳顶面 **`11.50 mm` → `EC11` 必买 `20 mm` 总轴长**；③ 电池上方必铺 **`0.3–0.5 mm` 麦拉/青稞绝缘片** | 详见 [`docs/15-sp108-assembly-guide.md`](15-sp108-assembly-guide.md) |
 
@@ -151,7 +151,7 @@ flowchart LR
    - [ ] 108 颗 `SK6812 MINI-E` 背光：开机默认纯白（`SAT=0, EFF=0, BRT_START=15, BRT_MAX=25`），闲置自动通过 `ext-power` (`P0.13`) 切断 `TPS22918`。
    - [ ] 15 分钟无操作进入深休眠（实测整机电流 `< 30 µA`），任意按键瞬间唤醒。
 3. **可选扩展**：同一硬件可直接适配开源 **Rust RMK** 固件（支持蓝牙无线 Vial 改键）或 ZMK Unibody Dongle 模式。
-4. **固件配置模板**：完整 `sp108.conf` 与 `sp108.dts` 骨架见 [`docs/17-sp108-nrf52840-zmk.md`](17-sp108-nrf52840-zmk.md) §四。
+4. **固件配置模板**：完整 [`firmware/zmk/sp108.conf`](../firmware/zmk/sp108.conf) 与 [`firmware/zmk/sp108.dts`](../firmware/zmk/sp108.dts) 已置于仓库根目录 `firmware/zmk/`（详细说明见 [`docs/17-sp108-nrf52840-zmk.md`](17-sp108-nrf52840-zmk.md) §四）。
 
 ---
 

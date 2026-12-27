@@ -20,18 +20,19 @@
 
 ---
 
-## 二、通用工程参考文档
+## 二、通用工程参考文档 (`docs/references/`)
 
 | 文件 | 内容 |
 | :--- | :--- |
-| [`06-phase4-power.md`](06-phase4-power.md) | 锂电安全红线、`BQ24075` 充电/限流计算、`1 MΩ` 电量分压与 µA 级深休眠电流测量手法 |
-| [`07-phase5-pcb.md`](07-phase5-pcb.md) | KiCad 8/9 插件（`kbplacer` / `Fabrication Toolkit`）、4 层板 90 Ω USB 差分与天线净空铁律 |
-| [`09-phase7-assembly-test.md`](09-phase7-assembly-test.md) | 裸板首次上电短路排查、全功能验收清单与排障手册 |
-| [`10-jis-layout.md`](10-jis-layout.md) / [`11-remap-profiles.md`](11-remap-profiles.md) | 日文键码（`INT2/4/5`、`LANG1/2`）、Windows/macOS 日文输入法设置与叠加层逻辑 |
+| [`references/06-phase4-power.md`](references/06-phase4-power.md) | 锂电安全红线、`BQ24075` 充电/限流计算、`1 MΩ` 电量分压与 µA 级深休眠电流测量手法 |
+| [`references/07-phase5-pcb.md`](references/07-phase5-pcb.md) | KiCad 8/9 插件（`kbplacer` / `Fabrication Toolkit`）、4 层板 90 Ω USB 差分与天线净空铁律 |
+| [`references/09-phase7-assembly-test.md`](references/09-phase7-assembly-test.md) | 裸板首次上电短路排查、全功能验收清单与排障手册 |
+| [`references/10-jis-layout.md`](references/10-jis-layout.md) / [`references/11-remap-profiles.md`](references/11-remap-profiles.md) | 日文键码（`INT2/4/5`、`LANG1/2`）、Windows/macOS 日文输入法设置与叠加层逻辑 |
 
 ---
 
-## 三、早期迭代归档文档（仅供参考，不作为开发依据）
+## 三、早期迭代归档文档 (`docs/archive/`，仅供参考)
 
-- [`01-spec-architecture.md`](01-spec-architecture.md)、[`02-tools-bom.md`](02-tools-bom.md)、[`03-phase1-wired-qmk.md`](03-phase1-wired-qmk.md)、[`05-phase3-wireless.md`](05-phase3-wireless.md)、[`08-phase6-case.md`](08-phase6-case.md)：早期双芯（RP2040 + nRF52840）与 65% 原型阶段文档。
-- [`04-phase2-module-bus.md`](04-phase2-module-bus.md)、[`12-modular-v2.md`](12-modular-v2.md)：已取消的磁吸模块化拼接方案存档。
+- [`archive/01-spec-architecture.md`](archive/01-spec-architecture.md)、[`archive/02-tools-bom.md`](archive/02-tools-bom.md)、[`archive/03-phase1-wired-qmk.md`](archive/03-phase1-wired-qmk.md)、[`archive/05-phase3-wireless.md`](archive/05-phase3-wireless.md)、[`archive/08-phase6-case.md`](archive/08-phase6-case.md)：早期双芯（RP2040 + nRF52840）与 65% 原型阶段文档。
+- [`archive/04-phase2-module-bus.md`](archive/04-phase2-module-bus.md)、[`archive/12-modular-v2.md`](archive/12-modular-v2.md)：已取消的磁吸模块化拼接方案存档。
+- [`archive/legacy-v0.3.json`](archive/legacy-v0.3.json)：早期 v0.2/v0.3 配列草稿。
