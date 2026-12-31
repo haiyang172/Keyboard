@@ -64,7 +64,7 @@ def build_keycap_meshes(switches):
     kc_yellow = Mesh3D()
     kc_cyan = Mesh3D()
 
-    yellow_labels = {"5,4", "5,7", "11,2", "11,5"}   # LAlt, LCtrl, RCtrl, RAlt (yellow in reference image!)
+    yellow_labels = {"5,4", "5,7", "11,2", "11,4"}   # LAlt, LCtrl, RCtrl, RAlt (yellow in reference image!)
     cyan_labels = {"5,6", "11,0", "11,1"}             # 無変換, 変換, かな (light blue in reference image!)
 
     for sw in switches:

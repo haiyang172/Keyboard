@@ -8,8 +8,8 @@
 
 | 协作组 | 主要负责目录 | 核心禁止越界事项 |
 | :--- | :--- | :--- |
-| **A. 键帽与采购组** | `layout/`, `docs/16-bom-cost-audit.md` | 改动任何键帽尺寸或 `3u` 卫星轴孔距时，必须开 Issue 通知 **B/C 组** 同步更新 |
-| **B. 硬件 / KiCad 组** | `hardware/pcb/` | 严禁在未确认 `3u` 孔距和灯位前发出 Gerber；严禁随意改动 `PRD-SP108.md` §3.2 已验证的射频安全引脚表 |
+| **A. 键帽与采购组** | `layout/`, `docs/16-bom-cost-audit.md` | 改动任何键帽尺寸或灯位方向时，必须开 Issue 通知 **B/C 组** 同步更新 |
+| **B. 硬件 / KiCad 组** | `hardware/pcb/` | 严禁在未确认最终灯位方向（上灯位/下灯位）前发出 Gerber；严禁随意改动 `PRD-SP108.md` §3.2 已验证的射频安全引脚表 |
 | **C. 结构 / 3D 打印组** | `hardware/case/` | 改完结构必须重跑 `hardware/case/scripts/generate_3d_models.py` 确认全部 STL `unmatched_directed_edges=0` 且同步 `fusion_sp108_generator.py` |
 | **D. 固件 / ZMK 组** | `firmware/`（或独立 `zmk-config-sp108` 仓库） | 严禁移除 `CONFIG_ZMK_MOUSE=n`（反作弊要求）或调高 `CONFIG_ZMK_RGB_UNDERGLOW_BRT_MAX` 超过安全电流上限 |
 
@@ -49,5 +49,5 @@ python3 layout/generate_keycap_laser_svg.py
 - [ ] KiCad **ERC** 与 **DRC** 全部 `0 Error`。
 - [ ] `USB-C` 的 `CC1`、`CC2` 各自独立接 `5.1 kΩ` 下拉电阻。
 - [ ] `MDBT50Q-1MV2` 陶瓷天线区域全 4 层保持净空（无铜皮、无走线）。
-- [ ] 7 组卫星轴安装孔与钢丝下方无贴片元件碰撞。
+- [ ] 8 组标准 `2u` 卫星轴安装孔与钢丝下方无贴片元件碰撞。
 - [ ] 导出 JLCPCB Gerber / BOM / CPL 后已在 JLCPCB 3D 预览中逐颗核对芯片、二极管与 `SK6812 MINI-E` 缺口方向。

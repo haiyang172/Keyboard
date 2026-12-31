@@ -9,7 +9,7 @@ IMPORTANT TAOBAO ROW HEIGHT CONVENTION (OEM / Cherry Sculpted Profiles):
   - 淘宝 R4 (Top 2 rows):   Esc / F1-F12 row AND `~ 1 2 3 ...` number row (includes Left Numpad 1u BS)
   - 淘宝 R3 (QWERTY row):   Tab / Q W E ... row (includes Left Numpad 1u `-`)
   - 淘宝 R2 (ASDF row):     Caps / A S D ... row (includes Left Numpad 1u `+`)
-  - 淘宝 R1 (Bottom 2 rows): Shift / Z X C ... row AND Ctrl / Alt / Space bottom row (includes 3u Space, 無変換, 変換, かな, 1u Fn)
+  - 淘宝 R1 (Bottom 2 rows): Shift / Z X C ... row AND Ctrl / Alt / Split Space (2.25u x 2) bottom row (includes 無変換, 変換, かな, 1u Ctrl, 1u Fn)
 """
 import html
 import json
@@ -25,7 +25,8 @@ CLEAN_MOD_OVERRIDES = {
     "無変換\n(Fn)": ("無変換", ""),
     "変換\n(BS/Fn)": ("変換", ""),
     "カタカナ\nひらがな": ("カタカナ", "ひらがな"),
-    "Space (3u)": ("", ""),  # Clean Apple-style blank spacebar (or optional subtle bar)
+    "Space L\n(2.25u)": ("", ""),
+    "Space R\n(2.25u)": ("", ""),
     "Back\nspace": ("BS", ""),
     "Num\nLock": ("Num", "Lock"),
 }
@@ -88,16 +89,16 @@ def render_key_svg(k, ox, oy):
     )
 
     raw = k["raw"]
-    if raw == "Space (3u)":
-        # Optional subtle light-bar (note: user can also leave 3u spacebar 100% blank Apple-style!)
-        bar_w, bar_h = 14.0, 0.7
+    if raw in ("Space L\n(2.25u)", "Space R\n(2.25u)"):
+        # Clean blank 2.25u split spacebar (standard 2u stabilizer! No engraving needed!)
+        bar_w, bar_h = 10.0, 0.7
         parts.append(
             f'<rect x="{tx + (tw - bar_w)/2:.2f}" y="{ty + th * 0.42:.2f}" '
             f'width="{bar_w:.2f}" height="{bar_h:.2f}" rx="0.35" fill="#9ca3af"/>'
         )
         parts.append(
             f'<text x="{tx + tw/2:.2f}" y="{ty + th*0.84:.2f}" text-anchor="middle" '
-            f'font-size="2.0" fill="#6b7280">(可选透光细条 / 也可留纯白无刻)</text>'
+            f'font-size="1.9" fill="#6b7280">2.25u 分裂空格(无刻)</text>'
         )
         return "\n  ".join(parts)
 
@@ -181,23 +182,23 @@ def build_full_svg(keys):
   <g id="SP108_All_108_Keys">
   {body}
   </g>
-  <text x="{MARGIN_X:.2f}" y="{total_h - 6.5:.2f}" font-size="2.6" fill="#6b7280">淘宝 OEM/原厂行高核对：最底两排=淘宝R1(空格3u/無変換1.25u/変換1.25u/かな1u/Fn1u) | ASD排=淘宝R2(左+1u) | QWE排=淘宝R3(左-1u) | 数字与F排=淘宝R4(左BS1u)</text>
+  <text x="{MARGIN_X:.2f}" y="{total_h - 6.5:.2f}" font-size="2.6" fill="#6b7280">淘宝 OEM/原厂行高核对：最底两排=淘宝R1(双分裂空格 2.25u×2 [均用标准2u卫星轴] / 無変換1.25u / 変換1.25u / かな1u / Ctrl1u / Fn1u) | ASD排=淘宝R2(左+1u) | QWE排=淘宝R3(左-1u) | 数字与F排=淘宝R4(左BS1u)</text>
 </svg>
 '''
 
 
 def build_addon_8keys_svg(keys):
-    """Extract all 8 keys that differ in size, legend, or row height from a basic 104/108 stock set,
-    labeled with UNAMBIGUOUS Chinese Taobao OEM/Cherry row heights (R1=bottom .. R4=top)!"""
+    """Extract all keys that need split-spacebar add-on or custom legend printing when paired with a 136-key
+    black frosted translucent Japanese Cherry set (which already includes 1u Ctrl & 1u Fn!)."""
     special_specs = [
-        ("Space (3u)",     3.0,  "最底排(淘宝R1)", "3u 空格 (可不刻字!)"),
-        ("無変換\n(Fn)",    1.25, "最底排(淘宝R1)", "1.25u (Ctrl/Alt同排)"),
-        ("変換\n(BS/Fn)",   1.25, "最底排(淘宝R1)", "1.25u (Ctrl/Alt同排)"),
-        ("カタカナ\nひらがな", 1.0, "最底排(淘宝R1)", "1u (Ctrl/Alt同排)"),
-        ("Fn",             1.0,  "最底排(淘宝R1)", "1u (125键套自带可省)"),
-        ("+",              1.0,  "ASD排(淘宝R2)",  "1u (左数字区)"),
-        ("-",              1.0,  "QWE排(淘宝R3)",  "1u (左数字区)"),
-        ("Back\nspace",    1.0,  "数字排(淘宝R4)", "1u (左数字区)"),
+        ("Space L\n(2.25u)", 2.25, "最底排(淘宝R1)", "2.25u 左空格 (标准2u卫星轴)"),
+        ("Space R\n(2.25u)", 2.25, "最底排(淘宝R1)", "2.25u 右空格 (标准2u卫星轴)"),
+        ("無変換\n(Fn)",      1.25, "最底排(淘宝R1)", "1.25u (Ctrl/Alt同排)"),
+        ("変換\n(BS/Fn)",     1.25, "最底排(淘宝R1)", "1.25u (Ctrl/Alt同排)"),
+        ("カタカナ\nひらがな",  1.0,  "最底排(淘宝R1)", "1u (Ctrl/Alt同排)"),
+        ("+",                1.0,  "ASD排(淘宝R2)",  "1u (左数字区)"),
+        ("-",                1.0,  "QWE排(淘宝R3)",  "1u (左数字区)"),
+        ("Back\nspace",      1.0,  "数字排(淘宝R4)", "1u (左数字区)"),
     ]
     picked = []
     for raw_target, w_req, row_cn, note in special_specs:
@@ -206,7 +207,7 @@ def build_addon_8keys_svg(keys):
                 picked.append((k, row_cn, note))
                 break
 
-    total_w = 278.0
+    total_w = 308.0
     total_h = 62.0
     cur_x = 0.0
     blocks = []
@@ -230,8 +231,8 @@ def build_addon_8keys_svg(keys):
     text {{ font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Microsoft YaHei", "Segoe UI", sans-serif; }}
   </style>
   <rect width="100%" height="100%" fill="#ffffff"/>
-  <text x="12.0" y="9.0" font-size="3.9" font-weight="700" fill="#111827">SP108 增补 8 颗键 · 1:1 激光镭雕透光矢量图 (已标明淘宝 R1–R4 行高!)</text>
-  <text x="12.0" y="14.6" font-size="2.5" fill="#4b5563">用法：淘宝买现货正刻透光日文套(覆盖100~101键) + 单买下方空白喷油黑透/雾透键帽寄给激光打标店按本图刻字（3u空格也可留纯空白不刻，仅刻后7颗！蓝框不刻）</text>
+  <text x="12.0" y="9.0" font-size="3.9" font-weight="700" fill="#111827">SP108 增补 8 颗键（双分裂 2.25u×2 + 6 颗定制字）· 1:1 矢量图 (已标明淘宝 R1–R4!)</text>
+  <text x="12.0" y="14.6" font-size="2.5" fill="#4b5563">用法：淘宝买 136 键黑透/白透 PC 日文套(自带 1u Ctrl 和 1u Fn，覆盖100键) + 买两颗 2.25u 雾透分裂空格(不刻字) + 仅定制右侧 6 颗小键！(蓝框不刻)</text>
   <g id="SP108_8_Addon_Keys">
   {"  ".join(blocks)}
   </g>
@@ -266,23 +267,22 @@ def write_quote_html(full_svg, addon_svg, out_path):
 <body>
 <div class="wrap">
   <div class="card">
-    <h1>SP108 淘宝透光键帽拿货 &amp; 激光打标询价卡（截图即可发客服！）</h1>
-    <p>💡 <b>核心原则</b>：高度优先统一买 <b>OEM 高度</b>（淘宝现货日文透光套、空白喷油透光键帽、3u 空格最齐全，且 100% 不卡上灯位！）。若选 XDA 均高则所有行高相同，完全不用区分 R1–R4。</p>
+    <h1>SP108 淘宝黑透/雾透 PC 键帽拿货 &amp; 定制询价卡（双分裂空格 2.25u×2 版）</h1>
+    <p>💡 <b>已彻底解决空格难题</b>：取消 Menu 键、改为 <b>2.25u + 2.25u 双分裂空格（总宽 4.5u，全机 8 组大键清一色标准 2u 卫星轴！）</b>。买 1 套 <b>136 键原厂黑透/白透 PC 日文成品</b>（自带 1u Ctrl 和 1u Fn，覆盖 100 颗键！）+ 2 颗 2.25u 雾透分裂空格 + 只定制 6 颗小键即可！</p>
     <div class="quote">
-      <b>【直接复制发给淘宝“激光打标/镭雕加工”客服的话术】</b><br>
-      你好老板！请问你们能接<b>喷油透光 ABS 键帽（自带半透白底材）的紫外激光打标/镭雕</b>吗？我只做 1 套（或者只刻 7 颗增补键），<b>1:1 矢量 SVG 图我已经做好了可以直接导入机器，不需要你们排版</b>，只要把表面漆层打穿透光就行。我把空白键帽直接寄到你们地址，请问可以接吗？大概多少钱？
+      <b>【直接复制发给淘宝透明 PC 定制客服（如航空次元舱 / 航空母键）的话术】</b><br>
+      你好老板！我配的是原厂高度黑透 PC 日文键帽，需要来图 UV 印字 <b>6 颗增补小键</b>（黑透底材或透明底材印黑底白字）：<b>2 颗 R1 1.25u</b>（無変換、変換）+ <b>4 颗 1u</b>（R1 カタカナ/ひらがな、R2 +、R3 -、R4 BS），<b>1:1 矢量 SVG 图我都画好了直接发您</b>，请问可以做吗？总共多少钱？
     </div>
   </div>
 
   <div class="card">
-    <h2>方案一（推荐 · 最省钱耐磨）：现货日文透光套 + 仅补下面 8 颗（3u 空格可不刻，只刻 7 颗！）</h2>
+    <h2>方案一（推荐 · 最省钱）：136 键黑透/白透日文成品 + 2 颗 2.25u 分裂空格 + 仅定制 6 颗小键！</h2>
     <div class="svgbox">{a_inline}</div>
     <table>
-      <tr><th>淘宝采购项</th><th>淘宝搜索关键词</th><th>必须核对的规格</th><th>参考价</th></tr>
-      <tr><td>① 现货正刻透光日文键帽套 (覆盖 100~101 键)</td><td><code>日文 正刻 透光键帽 OEM</code> 或 <code>日语假名 双色透光 键帽 130键</code></td><td><b>正刻透光</b>（非侧刻/非不透光热升华），尽量买 125~140 键套（自带 1u Fn）</td><td>¥60–¥110</td></tr>
-      <tr><td>② 空白 3u 透光/黑色空格 ×1</td><td><code>3u 空格 透光 OEM</code> 或 <code>YMDK 3u 空格 透明/黑色</code></td><td><b>同高度(OEM)</b>；到手第一时间量两个卫星轴孔中心距（标准为 <b>38.1 mm</b>）！</td><td>¥12–¥30</td></tr>
-      <tr><td>③ 空白喷油透光单键 ×6~7 颗</td><td><code>空白 喷油 透光键帽 无刻 OEM</code> 或 <code>ABS 喷油 透光 空白键帽</code></td><td>按上图<b>淘宝行高</b>买：<b>R1 1.25u×2、R1 1u×2、R2 1u×1、R3 1u×1、R4 1u×1</b></td><td>¥10–¥25</td></tr>
-      <tr><td>④ 淘宝/闲鱼激光打标加工</td><td><code>键帽 激光镭雕 加工</code> / <code>紫外激光打标 塑料按键</code></td><td>寄空白键帽 + 发 <code>sp108_addon_keys_laser_template.svg</code></td><td>¥25–¥50</td></tr>
+      <tr><th>淘宝采购项</th><th>实测可用店铺 / 搜索词</th><th>必须核对的规格</th><th>参考价</th></tr>
+      <tr><td>① 136 键原厂顶面雾透 PC 日文套 (覆盖 100 键，自带 1u Ctrl &amp; 1u Fn)</td><td>嗨撸外设 <code>id=1033670009502</code> (黑透白字) / pipi程 <code>id=1055344007038</code> (白透)</td><td><b>原厂高度 + 136 键盒装</b></td><td>¥32–¥45</td></tr>
+      <tr><td>② 两颗 2.25u 雾透/黑透分裂空格（不刻字）</td><td>黑透分裂空格增补（均用最标准的 <b>2u 卫星轴</b>，零孔距玄学！）</td><td><b>原厂高度 · 2.25u × 2 颗</b></td><td>¥10–¥25</td></tr>
+      <tr><td>③ 6 颗定制增补小键（1.25u ×2 + 1u ×4）</td><td>航空次元舱 <code>id=929992604206</code> (原厂 1.25u PC) / 航空母键 <code>id=822219420476</code></td><td>按上图<b>淘宝行高</b>：R1 1.25u×2、R1 1u×1、R2 1u×1、R3 1u×1、R4 1u×1</td><td>¥60–¥100</td></tr>
     </table>
   </div>
 

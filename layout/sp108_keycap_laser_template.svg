@@ -382,29 +382,30 @@
   <rect x="143.01" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
   <rect x="145.61" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
   <text x="154.49" y="134.32" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">無変換</text>
-  <rect x="166.83" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="169.43" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="178.31" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
-  <rect x="190.64" y="124.44" width="56.30" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="193.24" y="127.04" width="51.10" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <rect x="211.79" y="132.50" width="14.00" height="0.70" rx="0.35" fill="#9ca3af"/>
-  <text x="218.79" y="137.96" text-anchor="middle" font-size="2.0" fill="#6b7280">(可选透光细条 / 也可留纯白无刻)</text>
-  <rect x="247.79" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="250.39" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="259.27" y="134.32" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">変換</text>
-  <rect x="271.60" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="274.20" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="280.70" y="132.50" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">カタカナ</text>
-  <text x="280.70" y="136.92" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">ひらがな</text>
-  <rect x="290.65" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="293.25" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="302.13" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
-  <rect x="314.46" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="317.06" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="323.56" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Fn</text>
-  <rect x="333.51" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
-  <rect x="336.11" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
-  <text x="344.99" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Menu</text>
+  <rect x="166.83" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="169.43" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="175.93" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
+  <rect x="185.88" y="124.44" width="42.01" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="188.48" y="127.04" width="36.81" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <rect x="201.88" y="132.50" width="10.00" height="0.70" rx="0.35" fill="#9ca3af"/>
+  <text x="206.88" y="137.96" text-anchor="middle" font-size="1.9" fill="#6b7280">2.25u 分裂空格(无刻)</text>
+  <rect x="228.74" y="124.44" width="42.01" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="231.34" y="127.04" width="36.81" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <rect x="244.74" y="132.50" width="10.00" height="0.70" rx="0.35" fill="#9ca3af"/>
+  <text x="249.74" y="137.96" text-anchor="middle" font-size="1.9" fill="#6b7280">2.25u 分裂空格(无刻)</text>
+  <rect x="271.60" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="274.20" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="283.08" y="134.32" text-anchor="middle" font-size="3.20" font-weight="600" fill="#000000">変換</text>
+  <rect x="295.41" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="298.01" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="304.51" y="132.50" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">カタカナ</text>
+  <text x="304.51" y="136.92" text-anchor="middle" font-size="2.40" font-weight="600" fill="#000000">ひらがな</text>
+  <rect x="314.46" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="317.06" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="325.94" y="133.28" text-anchor="middle" font-size="2.90" font-weight="600" fill="#000000">Ctrl</text>
+  <rect x="338.28" y="124.44" width="18.20" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
+  <rect x="340.88" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
+  <text x="347.38" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Fn</text>
   <rect x="357.33" y="124.44" width="22.96" height="18.20" rx="1.2" fill="#f8fafc" stroke="#93c5fd" stroke-width="0.25"/>
   <rect x="359.93" y="127.04" width="17.76" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
   <text x="368.81" y="133.28" text-anchor="middle" font-size="3.30" font-weight="600" fill="#000000">Alt</text>
@@ -418,5 +419,5 @@
   <rect x="426.60" y="127.04" width="13.00" height="13.00" rx="1.0" fill="none" stroke="#3b82f6" stroke-width="0.18" stroke-dasharray="1.0,0.8"/>
   <text x="433.10" y="133.28" text-anchor="middle" font-size="4.20" font-weight="600" fill="#000000">→</text>
   </g>
-  <text x="14.00" y="160.56" font-size="2.6" fill="#6b7280">淘宝 OEM/原厂行高核对：最底两排=淘宝R1(空格3u/無変換1.25u/変換1.25u/かな1u/Fn1u) | ASD排=淘宝R2(左+1u) | QWE排=淘宝R3(左-1u) | 数字与F排=淘宝R4(左BS1u)</text>
+  <text x="14.00" y="160.56" font-size="2.6" fill="#6b7280">淘宝 OEM/原厂行高核对：最底两排=淘宝R1(双分裂空格 2.25u×2 [均用标准2u卫星轴] / 無変換1.25u / 変換1.25u / かな1u / Ctrl1u / Fn1u) | ASD排=淘宝R2(左+1u) | QWE排=淘宝R3(左-1u) | 数字与F排=淘宝R4(左BS1u)</text>
 </svg>
